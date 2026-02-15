@@ -163,7 +163,11 @@
           displayValue: true,
         });
 
-        successContainer.classList.add("show");
+        successContainer.classList.remove("show");
+
+        setTimeout(() => {
+          successContainer.classList.add("show");
+        }, 30);
       }
     </script>
 
